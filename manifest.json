@@ -1,0 +1,16 @@
+{
+  "name": "D Exchange",
+  "short_name": "D Exchange",
+  "description": "Exchange Naira and FCFA with a clear rate, fee, and final amount.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060C20",
+  "theme_color": "#060C20",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
